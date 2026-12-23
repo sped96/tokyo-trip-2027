@@ -1023,7 +1023,7 @@
           <h2 class="card-title">장소별 구글 지도 핀</h2>
           <p class="card-sub">아래 장소를 누르면 핀이 이동해요 (두 손가락으로 확대/이동)</p>
         </div>
-        <span class="day-badge" id="mapCountBadge">18곳</span>
+        <span class="day-badge" id="mapCountBadge">19곳</span>
       </div>
       <div class="map-frame-wrap">
         <iframe id="mapFrame" class="map-frame" title="도쿄 여행 장소 지도" src="about:blank?map=35.659892,139.817106,16"></iframe>
@@ -1041,9 +1041,9 @@
     </div>
 
     <div class="chip-row" aria-label="지도 분류 필터" id="mapChips">
-      <button class="chip active" data-cat="all">전체 (18)</button>
+      <button class="chip active" data-cat="all">전체 (19)</button>
       <button class="chip" data-cat="base">공항·숙소·약 (5)</button>
-      <button class="chip" data-cat="food">맛집·조식 (8)</button>
+      <button class="chip" data-cat="food">맛집·조식 (9)</button>
       <button class="chip" data-cat="hist">역사·명소 (5)</button>
     </div>
 
@@ -1448,6 +1448,7 @@ const DAYS = [
       { t: "10:00", title: "신주쿠 쇼핑", tag: "쇼핑", cls: "tag-shop", note: "이세탄 백화점 · 빅카메라 · 유니클로" },
       { t: "12:30", title: "점심 & 고려박물관", tag: "역사", cls: "tag-hist", note: "히가시신주쿠 제2한국광장빌딩 7층 · 12:00~17:00(입장 16:30 마감) · 일반 500엔 / 고등학생 200엔" },
       { t: "15:00", title: "오모테산도 · 하라주쿠", tag: "쇼핑", cls: "tag-shop", note: "스트리트 브랜드 · 편집숍 구경 (신주쿠에서 지하철 2정거장)" },
+      { t: "16:30", title: "멘 치라시 (麺散) · 까르보나라 우동", tag: "맛집", cls: "tag-shop", note: "오모테산도·하라주쿠 코스 중 이른 저녁 · 메이지진구마에(하라주쿠)역 도보 5분 · JR 하라주쿠역 도보 10분 · 神宮前 6-13-7 1F · 11:30~21:30 · 까르보나라 우동 + 튀김 사이드 인기 · 캐시리스 전용(신용카드·교통IC) · 줄 서는 인기점(예약 불가)" },
       { t: "17:30", title: "시부야 (스카이 전망대 선택 · 쇼핑)", tag: "쇼핑", cls: "tag-shop", note: "일몰~야경 · 로프트 · PARCO · SHIBUYA SKY는 15:00 이후 입장 성인 3,400엔(4인 114,240원 · WEB 2주 전 예약 · 마지막 입장 21:20)" },
       { t: "21:00", title: "시부야 → 호텔 복귀", tag: "이동", cls: "tag-move", note: "渋谷 21:00 → 21:39 潮見 (약 39분 · IC 407엔): 半蔵門線 → 永田町 有楽町線 환승 → 新木場 → JR 게이요선 1정거장" },
       { t: "21:50", title: "마지막 밤 보냉 준비", tag: "마운자로", cls: "tag-med", note: "보냉백·아이스팩 상태 점검 (아이스팩은 냉동실 또는 편의점 얼린 간식 활용)" }
@@ -1738,7 +1739,8 @@ const MAP_PLACES = [
   { cat: "hist", tag: "역사", cls: "tag-hist", name: "간토대지진 조선인 희생자 추도비", addr: "2-3 Yokoami, Sumida City, Tokyo", note: "2일차 15:30 · 요코아미초 공원 무료·상시", lat: 35.699411, lng: 139.796224, zoom: 15, url: "https://maps.google.com/?cid=2957255993531309934&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" },
   { cat: "hist", tag: "명소", cls: "tag-shop", name: "센소지 · 나카미세 거리", addr: "2-3-1 Asakusa, Taito City, Tokyo", note: "2일차 16:30 · 도쿄 최고 사찰(645년 창건)", lat: 35.714765, lng: 139.796655, zoom: 15, url: "https://maps.google.com/?cid=7785923974874169613&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" },
   { cat: "food", tag: "맛집", cls: "tag-shop", name: "아사쿠사 몬자 젠야 (ぜんや)", addr: "1-21-9 Asakusa, Taito City, Tokyo", note: "2일차 저녁 18:00 · 구글 4.8★ · 직원 조리·한국어 QR", lat: 35.711952, lng: 139.795250, zoom: 16, url: "https://maps.google.com/?cid=4325542765310884041&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" },
-  { cat: "hist", tag: "역사", cls: "tag-hist", name: "고려박물관 (신주쿠)", addr: "1-12-1 Ōkubo, Shinjuku City, Tokyo", note: "3일차 1/22(금) 12:30 · 수~일 12~17시(일반 500엔)", lat: 35.698493, lng: 139.703656, zoom: 16, url: "https://maps.google.com/?cid=5445958691070119511&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" }
+  { cat: "hist", tag: "역사", cls: "tag-hist", name: "고려박물관 (신주쿠)", addr: "1-12-1 Ōkubo, Shinjuku City, Tokyo", note: "3일차 1/22(금) 12:30 · 수~일 12~17시(일반 500엔)", lat: 35.698493, lng: 139.703656, zoom: 16, url: "https://maps.google.com/?cid=5445958691070119511&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" },
+  { cat: "food", tag: "맛집", cls: "tag-shop", name: "멘 치라시 (麺散)", addr: "6-chōme-13-7 Jingūmae, Shibuya City, Tokyo 150-0001", note: "3일차 1/22(금) 16:30 · 11:30~21:30 · 까르보나라 우동 · 캐시리스 전용", lat: 35.6664994, lng: 139.7050912, zoom: 16, url: "https://maps.google.com/?cid=6906870575870610827&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" }
 ];
 
 let activeMapIdx = 1;
