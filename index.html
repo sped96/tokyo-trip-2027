@@ -805,12 +805,12 @@
     </div>
     <div class="hero-stats">
       <div class="hero-stat">
-        <span class="lbl">순수 여행비 · 1인 834,233원</span>
-        <span class="val" id="heroPure">3,336,933원</span>
+        <span class="lbl">순수 여행비 · 1인 810,740원</span>
+        <span class="val" id="heroPure">3,242,959원</span>
       </div>
       <div class="hero-stat">
         <span class="lbl">총지출 (마운자로 포함)</span>
-        <span class="val" id="heroTotal">4,919,493원</span>
+        <span class="val" id="heroTotal">4,825,519원</span>
       </div>
       <div class="hero-stat">
         <span class="lbl">한국 대비 절약</span>
@@ -818,15 +818,15 @@
       </div>
       <div class="hero-stat">
         <span class="lbl">체크 진행</span>
-        <span class="val" id="heroProg">0 / 17</span>
+        <span class="val" id="heroProg">5 / 17</span>
       </div>
     </div>
     <div class="hero-progress">
       <div class="hero-progress-row">
         <span>출국 준비 체크리스트</span>
-        <span id="heroPct">0%</span>
+        <span id="heroPct">29%</span>
       </div>
-      <div class="bar-track"><div class="bar-fill" id="heroBar" style="width:0%"></div></div>
+      <div class="bar-track"><div class="bar-fill" id="heroBar" style="width:29%"></div></div>
     </div>
   </section>
 
@@ -862,6 +862,22 @@
       <button class="chip" data-day="4">4일차 (토)</button>
     </div>
 
+    <!-- Confirmed bookings -->
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title">확정된 예약 한눈에</h2>
+          <p class="card-sub">2026-12-23 발권·예약 완료 · 남은 것: 귀국 편 항공</p>
+        </div>
+        <span class="day-badge">2 / 3 완료</span>
+      </div>
+      <div class="info-rows">
+        <div class="info-row"><span class="info-k">가는 편</span><span class="info-v">KE711 1/20(수) ICN T2 13:25 → NRT T2 15:55 · 좌석 40열 A~D<small>발권 완료 (60,000마일 + 374,000원) · 40A·40B·40C·40D 모두 무료 지정 · 수속 마감 11:55 · 좌석 변경 1/18 13:25까지</small></span></div>
+        <div class="info-row"><span class="info-k">숙소</span><span class="info-v">도쿄 베이 시오미 프린스 호텔 · 3박 702,931원<small>예약 완료 · Superior Twin Room (Quad) 4인 1실 · 체크인 15:00 / 체크아웃 11:00 · 무료 취소 1/14(목) 15:59까지</small></span></div>
+        <div class="info-row"><span class="info-k">귀국 편</span><span class="info-v">1/23(토) 아직 미예약<small>최신 후보(G마켓 신한카드): 파라타 WE0502 13:25→16:15 908,800원(잔여 4석) · 제주 878,400원 · 트리니티 TW242 931,880원 / TW244 1,015,080원</small></span></div>
+      </div>
+    </div>
+
     <div id="daysContainer" style="display:flex;flex-direction:column;gap:12px;"></div>
 
     <!-- Hotel -->
@@ -869,15 +885,18 @@
       <div class="card-head">
         <div>
           <h2 class="card-title">숙소 · 도쿄 베이 시오미 프린스 호텔</h2>
-          <p class="card-sub">Tokyo Bay Shiomi Prince Hotel · 4인 1실 · 조식 불포함</p>
+          <p class="card-sub">Tokyo Bay Shiomi Prince Hotel · 4인 1실 · 조식 불포함 · 예약 완료</p>
         </div>
-        <span class="day-badge">확정</span>
+        <span class="day-badge">예약 완료</span>
       </div>
       <div class="info-rows">
-        <div class="info-row"><span class="info-k">객실</span><span class="info-v">수페리어 트윈룸 - 쿼드 29.7㎡<small>4인 1실 · 시몬스 침대 4개 (폭 110~114cm)</small></span></div>
-        <div class="info-row"><span class="info-k">요금</span><span class="info-v">3박 796,905원<small>조식 불포함 · 1박 265,635원 · 2027-01-19까지 무료 취소 · 잔여 4개</small></span></div>
+        <div class="info-row"><span class="info-k">예약</span><span class="info-v">G마켓 · 하나투어 예약 완료<small>2027-01-20(수)~23(토) 3박 · 체크인 15:00 / 체크아웃 11:00 · 성인 4명 · 예약번호는 비공개</small></span></div>
+        <div class="info-row"><span class="info-k">객실</span><span class="info-v">Superior Twin Room (Quad) 29.7㎡<small>객실 1개 · 성인 4명 · 침대 4개 (기본 110×206×2 + 엑스트라 110×192, 114×192)</small></span></div>
+        <div class="info-row"><span class="info-k">요금</span><span class="info-v">3박 702,931원<small>G마켓 12% 쿠폰 95,850원 적용 (798,781 → 702,931) · 스마일캐시 14,058원 적립 예정(전월 실적 충족 시, 체감 688,873원) · 조식 불포함 · 기존 796,905원 대비 −93,974원</small></span></div>
+        <div class="info-row"><span class="info-k">무료 취소</span><span class="info-v">2027-01-14(목) 15:59까지<small>이후 취소 시 798,781원 위약금 (국내시간)</small></span></div>
+        <div class="info-row"><span class="info-k">요청사항</span><span class="info-v">High Floor · Late Check-in 18:00 · Non-smoking<small>미확정 — 호텔 회신 대기</small></span></div>
         <div class="info-row"><span class="info-k">현장 별도</span><span class="info-v">숙박세 2,400엔 (약 20,160원)<small>1인 1박 200엔 × 4인 × 3박</small></span></div>
-        <div class="info-row"><span class="info-k">조식</span><span class="info-v">불포함<small>조식 포함 시 1,040,154원(+243,249원) · 현장 성인 4,000엔/인</small></span></div>
+        <div class="info-row"><span class="info-k">조식</span><span class="info-v">불포함<small>조식 포함 옵션 1,040,154원 (확정가 대비 +337,223원) · 현장 성인 4,000엔/인</small></span></div>
         <div class="info-row"><span class="info-k">특징</span><span class="info-v">5성급 · 9.3/10 (1,862리뷰)<small>2020년 오픈 · 욕실·화장실·세면대 분리 · 2층 대욕장·사우나 · 1층 패밀리마트 연결</small></span></div>
         <div class="info-row"><span class="info-k">접근</span><span class="info-v">시오미역 도보 1~2분<small>JR 게이요선 도쿄역 3정거장 7분 · 정문 나리타 직행버스</small></span></div>
         <div class="info-row"><span class="info-k">후기 메모</span><span class="info-v">침대 넉넉 · 욕실 분리 · 대욕장<small>아쉬운 점: 캐리어 4개 동시 펼 공간은 좁음 · 도쿄역 게이요선 환승 10~15분 · 청소 버튼 필수</small></span></div>
@@ -992,12 +1011,6 @@
         <a class="btn" href="https://travel.willer.co.jp/bus/airport-bus/shinkiba-narita/">
           <svg class="glyph" aria-hidden="true"><use href="#glyph-bus"></use></svg>WILLER 공항버스
         </a>
-        <a class="btn" href="prompt:2027년 1월 21일(목) 2·8독립선언 기념자료실(info@ayc0208.org) 방문 예약 메일 초안 작성해 줘. 4인(가족) 방문입니다.">
-          <svg class="glyph" aria-hidden="true"><use href="#glyph-mail"></use></svg>2·8자료실 메일 초안
-        </a>
-        <a class="btn" href="prompt:도쿄 3박 4일 미니앱(4인·시오미 프린스 조식 불포함 기준)으로 남은 예약(시오미 프린스·WILLER 공항버스 조기예매·TW244 4인·슬림클리닉 5mg 3세트)을 정리해 줘.">
-          <svg class="glyph" aria-hidden="true"><use href="#glyph-bell"></use></svg>피클에 예약 요청
-        </a>
       </div>
     </div>
   </section>
@@ -1084,13 +1097,13 @@
       <div class="cost-hero">
         <div class="cost-box">
           <span class="lbl">순수 여행비 (숙박세 포함)</span>
-          <span class="big" id="costPure">3,336,933<span class="unit">원</span></span>
-          <span class="sub">1인 834,233원</span>
+          <span class="big" id="costPure">3,242,959<span class="unit">원</span></span>
+          <span class="sub">1인 810,740원</span>
         </div>
         <div class="cost-box">
           <span class="lbl">총지출 (순수 + 마운자로)</span>
-          <span class="big" id="costTotal">4,919,493<span class="unit">원</span></span>
-          <span class="sub" id="costTotalPer">1인 1,229,873원</span>
+          <span class="big" id="costTotal">4,825,519<span class="unit">원</span></span>
+          <span class="sub" id="costTotalPer">1인 1,206,380원</span>
         </div>
         <div class="cost-box">
           <span class="lbl">한국 대비 절약</span>
@@ -1099,8 +1112,8 @@
         </div>
         <div class="cost-box accent">
           <span class="lbl">체감 여행비 (총지출 − 한국 약값)</span>
-          <span class="big" id="costNet">1,919,493<span class="unit">원</span></span>
-          <span class="sub" id="costNetPer">1인 479,873원</span>
+          <span class="big" id="costNet">1,825,519<span class="unit">원</span></span>
+          <span class="sub" id="costNetPer">1인 456,380원</span>
         </div>
       </div>
 
@@ -1112,12 +1125,12 @@
       <div class="card-head">
         <div>
           <h2 class="card-title">항목별 상세 내역</h2>
-          <p class="card-sub">확정가와 추정치를 구분해 적었습니다 · 항공+호텔 소계 2,140,505원 (1인 535,126원)</p>
+          <p class="card-sub">확정가와 추정치를 구분해 적었습니다 · 항공+호텔 소계 2,046,531원 (1인 511,633원)</p>
         </div>
       </div>
       <div class="cost-list" id="costList"></div>
       <div class="notice">
-        <strong>체감 여행비 계산:</strong> 총지출 4,919,493원 − 한국에서 3세트를 샀다면 낼 약값 3,000,000원(세트당 100만 원) = 1,919,493원 (1인 479,873원) · 순수 여행비 3,336,933원 − 절약 1,417,440원과 같은 값입니다.
+        <strong>체감 여행비 계산:</strong> 총지출 4,825,519원 − 한국에서 3세트를 샀다면 낼 약값 3,000,000원(세트당 100만 원) = 1,825,519원 (1인 456,380원) · 순수 여행비 3,242,959원 − 절약 1,417,440원과 같은 값입니다. 호텔은 기존 796,905원 → 확정 702,931원으로 −93,974원 절감(스마일캐시 14,058원 적립 반영 시 −108,032원).
       </div>
     </div>
 
@@ -1131,31 +1144,38 @@
       <div class="cost-list">
         <div class="cost-row">
           <div class="cost-row-l">
-            <span class="cost-name">기존 3인 (도쿄 프린스 3인룸 898,749원)</span>
-            <span class="cost-desc">1인당 순수 925,950원 → 지금 834,233원</span>
+            <span class="cost-name">호텔 확정 (트립닷컴 796,905원 → G마켓 쿠폰 702,931원)</span>
+            <span class="cost-desc">G마켓 12% 쿠폰 95,850원 적용 · 스마일캐시 14,058원 적립 예정(전월 실적 충족 시 체감 688,873원)</span>
           </div>
-          <span class="cost-amt" style="color:var(--green);">1인 −91,717원 ↓</span>
+          <span class="cost-amt" style="color:var(--green);">−93,974원 ↓</span>
+        </div>
+        <div class="cost-row">
+          <div class="cost-row-l">
+            <span class="cost-name">기존 3인 (도쿄 프린스 3인룸 898,749원)</span>
+            <span class="cost-desc">1인당 순수 925,950원 → 지금 810,740원</span>
+          </div>
+          <span class="cost-amt" style="color:var(--green);">1인 −115,210원 ↓</span>
         </div>
         <div class="cost-row">
           <div class="cost-row-l">
             <span class="cost-name">기존 4인 (도쿄 프린스 2인 2실 1,553,306원)</span>
-            <span class="cost-desc">순수 4,073,173원 → 지금 3,336,933원</span>
+            <span class="cost-desc">순수 4,073,173원 → 지금 3,242,959원</span>
           </div>
-          <span class="cost-amt" style="color:var(--green);">총 −736,240원 ↓</span>
+          <span class="cost-amt" style="color:var(--green);">총 −830,214원 ↓</span>
         </div>
         <div class="cost-row">
           <div class="cost-row-l">
             <span class="cost-name">체감 여행비 1인당</span>
-            <span class="cost-desc">기존 3인 610,963원 → 지금 479,873원</span>
+            <span class="cost-desc">기존 3인 610,963원 → 지금 456,380원</span>
           </div>
-          <span class="cost-amt" style="color:var(--green);">−131,090원 ↓</span>
+          <span class="cost-amt" style="color:var(--green);">−154,583원 ↓</span>
         </div>
         <div class="cost-row">
           <div class="cost-row-l">
             <span class="cost-name">조식 포함으로 바꾸면</span>
-            <span class="cost-desc">1,040,154원 (차액 +243,249원) · 현장 성인 4,000엔/인(4인×3박 약 403,200원)보다 저렴</span>
+            <span class="cost-desc">1,040,154원 (확정가 대비 +337,223원) · 현장 성인 4,000엔/인(4인×3박 약 403,200원)보다 저렴</span>
           </div>
-          <span class="cost-amt">+243,249원</span>
+          <span class="cost-amt">+337,223원</span>
         </div>
       </div>
     </div>
@@ -1172,34 +1192,34 @@
         <div class="cost-row sub">
           <div class="cost-row-l">
             <span class="cost-name">도쿄 베이 시오미 프린스 (4인 1실) <span class="tag tag-ok">기준</span></span>
-            <span class="cost-desc">숙박 796,905 + 공항버스 왕복 100,800 + JR 2일 왕복 26,746 · 조기예매(1,400엔) 시 917,731원</span>
+            <span class="cost-desc">숙박 702,931 + 공항버스 왕복 100,800 + JR 2일 왕복 26,746 · 조기예매(1,400엔) 시 823,757원</span>
           </div>
-          <span class="cost-amt">924,451원</span>
+          <span class="cost-amt">830,477원</span>
         </div>
         <div class="cost-row">
           <div class="cost-row-l">
             <span class="cost-name">네스트 호텔 도쿄 야에스 (2실)</span>
-            <span class="cost-desc">숙박비 1,046,808원 기준 · 기준 대비 +223,157원</span>
+            <span class="cost-desc">숙박비 1,046,808원 기준 · 기준 대비 +317,131원</span>
           </div>
           <span class="cost-amt">1,147,608원</span>
         </div>
         <div class="cost-row">
           <div class="cost-row-l">
             <span class="cost-name">소테츠 프레사 인 긴자 7초메 (2실)</span>
-            <span class="cost-desc">숙박비 1,218,573원 기준 · 기준 대비 +394,922원</span>
+            <span class="cost-desc">숙박비 1,218,573원 기준 · 기준 대비 +488,896원</span>
           </div>
           <span class="cost-amt">1,319,373원</span>
         </div>
         <div class="cost-row">
           <div class="cost-row-l">
             <span class="cost-name">도쿄 프린스 (2실)</span>
-            <span class="cost-desc">4인 2인 2실 기준 · 기준 대비 +870,775원</span>
+            <span class="cost-desc">4인 2인 2실 기준 · 기준 대비 +964,749원</span>
           </div>
           <span class="cost-amt">1,795,226원</span>
         </div>
       </div>
       <div class="notice">
-        공항버스 왕복은 1인 1,500엔×2(4인 100,800원), JR은 시오미↔도쿄역 2일 왕복 3,184엔(26,746원) 기준이에요. 12/23 조회 숙박비이며, 버스 조기예매(1,400엔)를 쓰면 시오미 프린스는 <strong>917,731원</strong>이에요.
+        공항버스 왕복은 1인 1,500엔×2(4인 100,800원), JR은 시오미↔도쿄역 2일 왕복 3,184엔(26,746원) 기준이에요. 숙박 702,931원은 G마켓 12% 쿠폰 적용 확정가이며, 버스 조기예매(1,400엔)를 쓰면 시오미 프린스는 <strong>823,757원</strong>이에요.
       </div>
     </div>
 
@@ -1207,42 +1227,42 @@
       <div class="card-head">
         <div>
           <h2 class="card-title">아시아나 마일리지 3분할 발권</h2>
-          <p class="card-sub">KE711 1/20(수) · 12/31 전 발권 필수 · 소멸분 23,442마일 전액 방어</p>
+          <p class="card-sub">KE711 1/20(수) · 2026-12-23 발권 완료 · 소멸 예정 23,442마일 전액 방어</p>
         </div>
-        <span class="day-badge">12/31 마감</span>
+        <span class="day-badge">발권 완료</span>
       </div>
       <div class="cost-list">
         <div class="cost-row">
           <div class="cost-row-l">
-            <span class="cost-name">엄마 계정 → 본인 + 아빠 2명</span>
-            <span class="cost-desc">30,000마일 + 187,000원 · 잔액 48,355(12/31 소멸 15,362) → 잔여 18,355</span>
+            <span class="cost-name">엄마 계정 → 본인 + 아빠 2명 <span class="tag tag-ok">발권 완료</span></span>
+            <span class="cost-desc">30,000마일 + 187,000원 · 발권 완료 · 40A 창가·40B 중간 무료 좌석 지정 · 잔액 48,355(12/31 소멸 15,362) → 잔여 18,355</span>
           </div>
           <span class="cost-amt">30,000마일</span>
         </div>
         <div class="cost-row">
           <div class="cost-row-l">
-            <span class="cost-name">아들(막내) 계정 (계정 정보 별도 확인) → 아들 1명</span>
-            <span class="cost-desc">15,000마일 + 93,500원 · 잔액 15,680(소멸 4,040) → 잔여 680</span>
+            <span class="cost-name">아들(막내) 계정 (계정 정보 별도 확인) → 아들 1명 <span class="tag tag-ok">발권 완료</span></span>
+            <span class="cost-desc">15,000마일 + 93,500원 · 발권 완료 · 40C 복도 무료 좌석 지정 · 잔액 15,680(소멸 4,040) → 잔여 680</span>
           </div>
           <span class="cost-amt">15,000마일</span>
         </div>
         <div class="cost-row">
           <div class="cost-row-l">
-            <span class="cost-name">딸(큰애) 계정 (계정 정보 별도 확인) → 딸 1명</span>
-            <span class="cost-desc">15,000마일 + 93,500원 · 잔액 18,706(소멸 4,040) → 잔여 3,706 · 0마일 중복 번호 주의 · 계정 정보 별도 확인</span>
+            <span class="cost-name">딸(큰애) 계정 (계정 정보 별도 확인) → 딸 1명 <span class="tag tag-ok">발권 완료</span></span>
+            <span class="cost-desc">15,000마일 + 93,500원 · 발권 완료 · 40D 복도 무료 좌석 지정 · 잔액 18,706(소멸 4,040) → 잔여 3,706 · 0마일 중복 번호 주의 · 계정 정보 별도 확인</span>
           </div>
           <span class="cost-amt">15,000마일</span>
         </div>
         <div class="cost-row sub">
           <div class="cost-row-l">
-            <span class="cost-name">합계 — 4인 60,000마일 + 유류·세금 374,000원</span>
-            <span class="cost-desc">소멸분 23,442마일 전액 방어 (15,362 + 4,040 + 4,040) · 1인 15,000마일 + 93,500원</span>
+            <span class="cost-name">합계 — 4인 60,000마일 + 유류·세금 374,000원 <span class="tag tag-ok">발권 완료</span></span>
+            <span class="cost-desc">발권 완료 · 소멸분 23,442마일 전액 방어 (15,362 + 4,040 + 4,040) · 1인 15,000마일 + 93,500원 · 좌석 변경 기한 2027-01-18 13:25 · 탑승 후 40B ↔ 40D 바꿔 앉으면 엄마·딸·아들 | 통로 | 아빠</span>
           </div>
           <span class="cost-amt">60,000마일</span>
         </div>
       </div>
       <div class="notice">
-        아빠는 아시아나 0마일(대한항공 스카이패스 125,382마일 별도 보유). 가족 합산은 로그인 회원 본인 1인 예매 시에만 되어 계정별로 나눠 발권하고, 발권 후 대한항공 <strong>02-2656-2001</strong>로 동반 연결을 요청하세요. <strong>마일리지 통합 전환은 발권 완료 후로 보류</strong> — 전환하면 가족 아시아나 마일리지를 함께 쓸 수 없게 됩니다.
+        아빠는 아시아나 0마일(대한항공 스카이패스 125,382마일 별도 보유). <strong>3분할 발권 완료</strong> — 소멸 예정 23,442마일을 전액 방어했습니다. 운항 B737-8 (3-3 배열) · 무료 기내식·음료 · 위탁 23kg 1개·기내 10kg 1개 · 수속 마감 출발 90분 전(11:55) · 좌석 변경 출발 48시간 전(2027-01-18 13:25)까지. <strong>마일리지 통합 전환은 발권 완료 후로 보류</strong> — 전환하면 가족 아시아나 마일리지를 함께 쓸 수 없게 됩니다.
       </div>
     </div>
 
@@ -1365,7 +1385,7 @@
           <h2 class="card-title">예약 · 행정 체크</h2>
           <p class="card-sub">누르면 바로 저장됩니다 (가족 공유 시 함께 반영)</p>
         </div>
-        <span class="day-badge" id="chkBadge1">0/11</span>
+        <span class="day-badge" id="chkBadge1">4/11</span>
       </div>
       <div class="chk-list" id="chk-book"></div>
     </div>
@@ -1376,7 +1396,7 @@
           <h2 class="card-title">서류 · 마운자로 보냉 체크</h2>
           <p class="card-sub">인천공항 입국 통관 끝날 때까지 박스째 보관 권장</p>
         </div>
-        <span class="day-badge" id="chkBadge2">0/6</span>
+        <span class="day-badge" id="chkBadge2">1/6</span>
       </div>
       <div class="chk-list" id="chk-pack"></div>
       <div class="notice">
@@ -1387,9 +1407,6 @@
     <div class="card">
       <div class="action-row" style="justify-content:space-between;">
         <button class="btn btn-danger" id="btnResetAsk">체크 초기화</button>
-        <a class="btn" href="prompt:도쿄 3박 4일 미니앱 체크리스트 상태 확인하고 남은 준비물 정리해 줘.">
-          <svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>남은 준비물 묻기
-        </a>
       </div>
       <div class="reset-confirm" id="resetConfirm">
         <span>저장된 체크 표시를 모두 지울까요?</span>
@@ -1410,10 +1427,10 @@ const DAYS = [
     date: "1/20 (수)",
     sub: "KE711 13:25 인천 출발 → 15:55 나리타 T2 → 직행버스 WK8402 → 18:05 호텔 정문",
     items: [
-      { t: "13:25", title: "인천공항 T2 출발 (KE711 · 대한항공 직항)", tag: "이동", cls: "tag-move", note: "ICN 13:25 → NRT T2 15:55 · 4인 60,000마일 + 유류·세금 374,000원 (엄마 2명 · 아들 1명 · 딸 1명 3분할 발권 · 12/31 전)" },
+      { t: "13:25", title: "인천공항 T2 출발 (KE711 · 발권 완료 · 좌석 40열)", tag: "이동", cls: "tag-move", note: "ICN T2 13:25 → NRT T2 15:55 · B737-8 (3-3 배열) · 4인 60,000마일 + 374,000원 발권 완료 (소멸 예정 23,442마일 전액 방어) · 좌석 40열 A~D (엄마 40A 창가 · 아빠 40B 중간 · 아들 40C 복도 · 딸 40D 복도 · 날개 위 구역 무료 지정) · 수속 마감 11:55 · 좌석 변경 1/18 13:25까지 · 위탁 23kg 1개 · 기내 10kg 1개" },
       { t: "15:55", title: "나리타 T2 도착 · 입국·수하물", tag: "이동", cls: "tag-move", note: "T2 1층 7번 승차장 (T1은 1층 3번) · 4인 캐리어가 있으니 16:45 버스 탑승 30분 전까지 나가기 · 트렁크 캐리어 1인 1개 원칙" },
       { t: "16:45", title: "직행버스 WK8402 (成田シャトル新木場線)", tag: "이동", cls: "tag-move", note: "나리타 T2 16:45 (T1 16:50) → 시오미 프린스 호텔 정문 18:05 · WILLER EXPRESS · 약 75분 · 편도 1,400엔(24시간 전 조기예매)/1,500엔 · 예비 WK8403 T2 19:00 → 호텔 20:20 · 항공기 지연 시 당일 전액 환불" },
-      { t: "18:05", title: "도쿄 베이 시오미 프린스 호텔 체크인", tag: "숙소", cls: "tag-hotel", note: "수페리어 트윈 쿼드 29.7㎡ · 4인 1실 · 시몬스 침대 4개(폭 110~114cm) · 조식 불포함 · 욕실·화장실·세면대 분리 · 1층 패밀리마트 연결 · 숙박세 1인 1박 200엔 현장" },
+      { t: "18:05", title: "도쿄 베이 시오미 프린스 호텔 체크인", tag: "숙소", cls: "tag-hotel", note: "예약 완료 · Superior Twin Room (Quad) 29.7㎡ · 4인 1실 · 침대 4개(110×206×2 + 엑스트라 110×192, 114×192) · 조식 불포함 · 욕실·화장실·세면대 분리 · 1층 패밀리마트 연결 · 숙박세 1인 1박 200엔 현장 · Late Check-in 18:00 요청(미확정)" },
       { t: "18:40", title: "마루에츠 시오미점 장보기", tag: "쇼핑", cls: "tag-shop", note: "호텔 도보 2~3분 · 09:00~01:00 · 내일 아침용 딸기·과일·요거트·빵·도시락·생수 사서 객실 냉장고에" },
       { t: "19:20", title: "첫날 저녁 · 나카우 시오미점 (なか卯)", tag: "맛집", cls: "tag-shop", note: "호텔 도보 1~2분 · 04:00~03:00 · 규동·우동·조식 정식 · 따뜻한 밥으로 이동 피로 풀기 · 다른 선택은 호텔 식당 또는 도쿄역(게이요선 7분)" },
       { t: "20:30", title: "2층 대욕장·사우나 (또는 객실 휴식)", tag: "숙소", cls: "tag-hotel", note: "시오미 첫밤은 여유 있게 · 운영시간·요금은 프런트에 확인 · 도쿄타워 야경은 도쿄역 경유 50분 거리라 첫날은 대욕장 추천" }
@@ -1430,7 +1447,7 @@ const DAYS = [
       { t: "10:00", title: "슬림클리닉 긴자점 (넥타 클리닉) · 마운자로 5mg 3세트", tag: "마운자로", cls: "tag-med", note: "신바시 1-5-5 그란벨 긴자 빌딩Ⅱ 10층 · 신바시역 도보 5분 · 성인 1인씩 각자 예약 · 여권 지참 · 소개 코드 별도 입력 시 ¥500 할인 · 증명서 포함 62,800엔/세트 · 1월 가격 공지 확인 · 약은 보냉백에 넣어 호텔 냉장고까지 차량 18~25분(7.1~7.4km) 또는 들고 다니기" },
       { t: "12:10", title: "쿠로부타 돈카츠 호리이치 (신바시)", tag: "맛집", cls: "tag-shop", note: "미슐랭 빕구르망 · 구글 4.7★ · 신바시 3-8-5 B1F (도보 5분) · 점심 2부제 12:10 (50분제 · 구글 지도 사전 예약 필수 · 일괄 결제) · 특선 로스+왕새우튀김/히레 추천" },
       { t: "13:15", title: "이봉창 의사 의거지 · 니쥬바시", tag: "역사", cls: "tag-hist", note: "사쿠라다몬(경시청 앞) 무료·상시 개방 → 바로 옆 김지섭 의사 의거지(니쥬바시) · 신바시에서 지하철 약 12분(2.0km)" },
-      { t: "14:15", title: "2·8독립선언 기념비 & 자료실", tag: "역사", cls: "tag-hist", note: "재일본한국YMCA(스이도바시/진보초) · 기념비 상시 / 2층 자료실은 평일(목요일 오픈) 사전 메일 예약 필수(info@ayc0208.org) · 사쿠라다몬에서 지하철 약 15분(3.0km)" },
+      { t: "14:15", title: "2·8독립선언 기념비 & 자료실", tag: "역사", cls: "tag-hist", note: "재일본한국YMCA(스이도바시/진보초) · 기념비 상시 / 2층 자료실은 평일(목요일 오픈) 사전 메일 예약 필수(기관 홈페이지 안내) · 사쿠라다몬에서 지하철 약 15분(3.0km)" },
       { t: "15:30", title: "간토대지진 조선인 희생자 추도비", tag: "역사", cls: "tag-hist", note: "료고쿠 요코아미초 공원 · 무료 · 상시 개방 · YMCA에서 지하철 약 20분(4.1km)" },
       { t: "16:30", title: "아사쿠사 센소지 · 나카미세 거리", tag: "쇼핑", cls: "tag-shop", note: "도쿄 최고(最古) 사찰(645년 창건) · 에도 서민 문화 & 1945 대공습 재건 · 기념품 구경 · 추도비에서 지하철/버스 약 12분(2.0km)" },
       { t: "18:00", title: "아사쿠사 몬자 젠야 (ぜんや)", tag: "맛집", cls: "tag-shop", note: "아사쿠사역 6번 출구 도보 2분 · 10:30~23:00 · 1인 1메뉴 · 한국어 QR 주문 + 직원 직접 조리 + 탈취제 · 명란 모찌·삼겹 김치 추천" },
@@ -1463,28 +1480,28 @@ const DAYS = [
       { t: "07:30", title: "마지막 아침 조식", tag: "맛집", cls: "tag-shop", note: "나카우 시오미점(04:00~03:00) 또는 패밀리마트(1층 · 24h) · 마루에츠는 09:00 오픈이라 이날은 패스" },
       { t: "09:30", title: "체크아웃 & 마운자로 기내 패킹", tag: "마운자로", cls: "tag-med", note: "무조건 기내 휴대(위탁 금지) · 입국 통관 끝날 때까지 원래 박스째 보냉백 보관 · 숙박세 2,400엔(4인×3박) 정산" },
       { t: "09:45", title: "직행버스 WK8301 · 호텔 정문 출발", tag: "이동", cls: "tag-move", note: "시오미 프린스 정문 09:45 → 나리타 T3 11:07 → T2 11:10 → T1 11:15 (약 90분) · TW244는 T1 출발 · 2시간 45분 여유 · 트렁크 캐리어 1인 1개" },
-      { t: "14:00", title: "귀국편 탑승 (TW244 · 트리니티항공)", tag: "이동", cls: "tag-move", note: "NRT T1 14:00 → ICN T1 17:10 (위탁 15kg · 4인 969,600원 · 1인 242,400원)" },
+      { t: "14:00", title: "귀국편 탑승 (TW244 후보 · 아직 미예약)", tag: "이동", cls: "tag-move", note: "NRT T1 14:00 → ICN T1 17:10 (위탁 15kg · 4인 969,600원 · 1인 242,400원) · 아직 미예약 — 최신 G마켓 신한카드 후보: 파라타 WE0502 13:25→16:15 908,800원(잔여 4석) · 제주 10:40/11:50 878,400원 · 트리니티 TW242 931,880원 / TW244 1,015,080원" },
       { t: "18:00", title: "인천 T1 → 대전도룡 리무진", tag: "이동", cls: "tag-move", note: "우등 리무진 탑승 (약 2시간 30분) · 20:30경 도룡 도착 (4인 약 243,600원 추정)" }
     ]
   }
 ];
 
 const CHK_BOOK = [
-  { id: "chk_ke_2", title: "대한항공 KE711 — 엄마 계정 2명 (본인+아빠)", meta: "30,000마일 + 187,000원 · 잔액 48,355(12/31 소멸 15,362) → 잔여 18,355 · 12/31 전 발권 필수" },
-  { id: "chk_ke_1", title: "대한항공 KE711 — 아들(막내) 1명 (계정 정보 별도 확인)", meta: "15,000마일 + 93,500원 · 잔액 15,680(소멸 4,040) → 잔여 680 · 발권 후 02-2656-2001 동반 연결" },
-  { id: "chk_ke_onji", title: "대한항공 KE711 — 딸(큰애) 1명 (계정 정보 별도 확인)", meta: "15,000마일 + 93,500원 · 잔액 18,706(소멸 4,040) → 잔여 3,706 · 0마일 중복 번호 주의 · 계정 정보 별도 확인" },
-  { id: "chk_ret", title: "귀국편 항공 (1/23 토 · 트리니티 TW244 14:00)", meta: "4인 969,600원 · NRT T1 14:00 → ICN T1 17:10 (위탁 15kg)" },
-  { id: "chk_htl", title: "도쿄 베이 시오미 프린스 호텔 (1/20~23 · 3박 · 4인 1실)", meta: "수페리어 트윈 쿼드 29.7㎡ · 조식 불포함 796,905원(1박 265,635원) · 1/19까지 무료 취소 · 잔여 4개" },
+  { id: "chk_ke_2", done: true, title: "대한항공 KE711 — 엄마 계정 2명 (본인+아빠) · 발권 완료", meta: "30,000마일 + 187,000원 · 발권 완료 · 40A 창가·40B 중간 무료 좌석 지정 · 잔액 48,355(12/31 소멸 15,362) → 잔여 18,355" },
+  { id: "chk_ke_1", done: true, title: "대한항공 KE711 — 아들(막내) 1명 · 발권 완료", meta: "15,000마일 + 93,500원 · 발권 완료 · 40C 복도 무료 좌석 지정 · 잔액 15,680(소멸 4,040) → 잔여 680" },
+  { id: "chk_ke_onji", done: true, title: "대한항공 KE711 — 딸(큰애) 1명 · 발권 완료", meta: "15,000마일 + 93,500원 · 발권 완료 · 40D 복도 무료 좌석 지정 · 잔액 18,706(소멸 4,040) → 잔여 3,706" },
+  { id: "chk_ret", title: "귀국편 항공 (1/23 토 · 트리니티 TW244 14:00) — 미예약", meta: "4인 969,600원 · NRT T1 14:00 → ICN T1 17:10 (위탁 15kg) · 최신 후보: 파라타 WE0502 13:25→16:15 908,800원(잔여 4석) · 제주 878,400원 · 트리니티 TW242 931,880원 / TW244 1,015,080원" },
+  { id: "chk_htl", done: true, title: "도쿄 베이 시오미 프린스 호텔 (1/20~23 · 3박 · 4인 1실) · 예약 완료", meta: "Superior Twin Room (Quad) · 702,931원 (12% 쿠폰) · 무료 취소 1/14(목) 15:59까지" },
   { id: "chk_bus", title: "공항 직행버스 사전 조기예매 (WILLER 成田シャトル新木場線)", meta: "1/20 WK8402 T2 16:45 → 호텔 18:05 / 1/23 WK8301 호텔 09:45 → T1 11:15 · 출발 24시간 전까지 1,400엔 · 4인 왕복 11,200엔(약 94,080원)" },
   { id: "chk_mj_res", title: "슬림클리닉 긴자점 (1/21 목 10:00 · 마운자로 5mg 3세트)", meta: "성인 1인씩 각자 예약 · 소개 코드 별도 입력 · 1월 가격 공지 확인 후 · 여권 지참" },
-  { id: "chk_28", title: "2·8독립선언 기념자료실 예약 메일", meta: "1/21(목) 평일 방문 · info@ayc0208.org 사전 신청" },
+  { id: "chk_28", title: "2·8독립선언 기념자료실 예약 메일", meta: "1/21(목) 평일 방문 · 기관 홈페이지 사전 신청" },
   { id: "chk_horiichi", title: "쿠로부타 돈카츠 호리이치 예약", meta: "1/21(목) 점심 12:10 (2부제 · 50분제 · 구글 지도 예약 필수 · 일괄 결제)" },
   { id: "chk_leave", title: "휴가 신청 · 업무 인계", meta: "1/20(수) 학교 일정 · 업무 인계 조율" },
   { id: "chk_acad", title: "아들 학원 보강/결석 조정", meta: "1/20(수) 영어(밤) · 1/23(토) 수학(18~22시)" }
 ];
 
 const CHK_PACK = [
-  { id: "chk_pass", title: "4인 여권 유효기간 확인", meta: "만료일 6개월 이상 여유 + 항공권 영문명 일치 (4인)" },
+  { id: "chk_pass", done: true, title: "4인 여권 유효기간 확인", meta: "만료일 6개월 이상 여유 + 항공권 영문명 일치 (4인)" },
   { id: "chk_doc", title: "영문 처방 증명서 + 영수증 챙기기 (3세트)", meta: "슬림클리닉 종이 원본 + 이메일 PDF 사본 보관" },
   { id: "chk_box", title: "마운자로 원래 박스째 기내 휴대 (3세트)", meta: "위탁 수하물 금지(동결 위험) · 2펜/1박스 × 3세트" },
   { id: "chk_cool", title: "보냉백 + 200g 이하 아이스팩", meta: "수건/키친타월로 감싸 약 상자에 직접 닿지 않게 포장" },
@@ -1533,11 +1550,13 @@ function renderDays(filter) {
 }
 
 // ---------- Checklist ----------
+function chkDone(item) { return lsGet(item.id, item.done ? "1" : "0") === "1"; }
+
 function renderChecklist(list, elId) {
   const el = document.getElementById(elId);
   el.innerHTML = "";
   list.forEach(item => {
-    const done = lsGet(item.id, "0") === "1";
+    const done = chkDone(item);
     const btn = document.createElement("button");
     btn.className = "chk-row" + (done ? " done" : "");
     btn.type = "button";
@@ -1550,7 +1569,7 @@ function renderChecklist(list, elId) {
       </span>
     `;
     btn.addEventListener("click", () => {
-      const next = lsGet(item.id, "0") === "1" ? "0" : "1";
+      const next = chkDone(item) ? "0" : "1";
       lsSet(item.id, next);
       btn.classList.toggle("done", next === "1");
       btn.setAttribute("aria-pressed", next === "1" ? "true" : "false");
@@ -1561,8 +1580,8 @@ function renderChecklist(list, elId) {
 }
 
 function updateProgress() {
-  const bDone = CHK_BOOK.filter(i => lsGet(i.id, "0") === "1").length;
-  const pDone = CHK_PACK.filter(i => lsGet(i.id, "0") === "1").length;
+  const bDone = CHK_BOOK.filter(i => chkDone(i)).length;
+  const pDone = CHK_PACK.filter(i => chkDone(i)).length;
   const total = CHK_BOOK.length + CHK_PACK.length;
   const done = bDone + pDone;
   const pct = Math.round((done / total) * 100);
@@ -1574,8 +1593,8 @@ function updateProgress() {
 }
 
 // ---------- Cost calculator (4인 확정 예산) ----------
-const PURE = { keTax: 374000, ret: 969600, hotel: 796905, limo: 243600, local: 932668, stayTax: 20160 };
-const PURE_TOTAL = 374000 + 969600 + 796905 + 243600 + 932668 + 20160; // 3,336,933
+const PURE = { keTax: 374000, ret: 969600, hotel: 702931, limo: 243600, local: 932668, stayTax: 20160 };
+const PURE_TOTAL = 374000 + 969600 + 702931 + 243600 + 932668 + 20160; // 3,242,959 (호텔 796,905 → 702,931, −93,974)
 const MJ_JP = 527520;   // 62,800엔 × 8.4
 const MJ_KR = 1000000;  // 대전 성지 1세트 기준
 const MJ_SAVE = 472480; // 1,000,000 − 527,520
@@ -1618,9 +1637,9 @@ function renderCost() {
   document.getElementById("costNetPer").textContent = `1인 ${fmt(perNet)}원`;
 
   const baseRows = [
-    { name: "가는 편 항공 (1/20 수 · KE711)", badge: "마일리지", bcls: "tag-med", desc: "ICN 13:25 → NRT T2 15:55 · 4인 60,000마일 + 유류·세금 374,000원 (1인 15,000마일 + 93,500원)", amt: PURE.keTax, color: "#3B2E7E" },
-    { name: "귀국 편 항공 (1/23 토 · TW244)", badge: "확정", bcls: "tag-ok", desc: "NRT T1 14:00 → ICN T1 17:10 · 위탁 15kg · 4인 969,600원 (1인 242,400원)", amt: PURE.ret, color: "#6B5BD1" },
-    { name: "도쿄 베이 시오미 프린스 호텔 (3박)", badge: "확정", bcls: "tag-ok", desc: "수페리어 트윈 쿼드 29.7㎡ · 4인 1실 · 조식 불포함 · 1박 265,635원 · 1/19까지 무료 취소 · 잔여 4개", amt: PURE.hotel, color: "#B26A00" },
+    { name: "가는 편 항공 (1/20 수 · KE711)", badge: "발권 완료", bcls: "tag-ok", desc: "ICN T2 13:25 → NRT T2 15:55 · 4인 60,000마일 + 유류·세금 374,000원 (1인 15,000마일 + 93,500원) · 40열 A~D 무료 좌석 · 소멸 23,442마일 방어", amt: PURE.keTax, color: "#3B2E7E" },
+    { name: "귀국 편 항공 (1/23 토 · TW244)", badge: "미예약", bcls: "tag-move", desc: "NRT T1 14:00 → ICN T1 17:10 · 위탁 15kg · 4인 969,600원 (1인 242,400원) · 아직 미예약 · 최신 후보: 파라타 WE0502 908,800원 · 제주 878,400원 · 트리니티 TW242 931,880원 / TW244 1,015,080원", amt: PURE.ret, color: "#6B5BD1" },
+    { name: "도쿄 베이 시오미 프린스 호텔 (3박)", badge: "예약 완료", bcls: "tag-ok", desc: "Superior Twin Room (Quad) · 4인 1실 · 조식 불포함 · G마켓 12% 쿠폰 적용 702,931원 (기존 796,905 → −93,974) · 무료 취소 1/14 15:59까지 · 스마일캐시 14,058원 적립 예정", amt: PURE.hotel, color: "#B26A00" },
     { name: "대전↔인천 리무진 (4인)", badge: "추정", bcls: "tag-move", desc: "도룡 07:21·07:41 우등 · 1인 60,900원(왕복+심야) × 4인", amt: PURE.limo, color: "#64748B" },
     { name: "현지 식비·교통·입장료 (4인)", badge: "추정", bcls: "tag-move", desc: "나리타 직행버스·JR 게이요선·지하철·식비·입장료 포함 · 1인 233,167원", amt: PURE.local, color: "#2E8B57" },
     { name: "도쿄 숙박세 (현장 결제)", badge: "현장", bcls: "tag-hotel", desc: "1인 1박 200엔 × 4인 × 3박 = 2,400엔 (환율 8.4원)", amt: PURE.stayTax, color: "#94A3B8" }
@@ -1724,7 +1743,7 @@ tabBtns.forEach(b => b.addEventListener("click", () => setTab(b.dataset.tab)));
 // ---------- Map ----------
 const MAP_PLACES = [
   { cat: "base", tag: "공항", cls: "tag-move", name: "나리타 국제 공항 (NRT)", addr: "1-1 Furugome, Narita, Chiba 282-0004", note: "1/20(수) 15:55 도착 · 1/23(토) 14:00 출발 · 직행버스 T2 1층 7번·T1 1층 3번", lat: 35.770178, lng: 140.384322, zoom: 12, url: "https://maps.google.com/?cid=15379275550635268769&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" },
-  { cat: "base", tag: "숙소", cls: "tag-hotel", name: "도쿄 베이 시오미 프린스 호텔", addr: "2-chōme-8-16 Shiomi, Koto City, Tokyo 135-0052", note: "1/20~23 3박 · 4인 1실 · 조식 불포함 · 정문 나리타 직행버스 · 1층 패밀리마트", lat: 35.6598924, lng: 139.8171055, zoom: 16, url: "https://maps.google.com/?cid=16358936904616994525&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" },
+  { cat: "base", tag: "숙소", cls: "tag-hotel", name: "도쿄 베이 시오미 프린스 호텔", addr: "2-chōme-8-16 Shiomi, Koto City, Tokyo 135-0052", note: "1/20~23 3박 · 4인 1실 · 예약 완료 · 조식 불포함 · 정문 나리타 직행버스 · 1층 패밀리마트", lat: 35.6598924, lng: 139.8171055, zoom: 16, url: "https://maps.google.com/?cid=16358936904616994525&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" },
   { cat: "base", tag: "역", cls: "tag-move", name: "시오미역 (JR 게이요선)", addr: "2-chōme-7 Shiomi, Koto City, Tokyo 135-0052", note: "호텔 도보 1~2분 · 도쿄역 3정거장 7분(IC 199엔)", lat: 35.6587316, lng: 139.8174046, zoom: 16, url: "https://maps.google.com/?cid=3860066308339555327&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" },
   { cat: "base", tag: "마운자로", cls: "tag-med", name: "슬림클리닉 긴자점 (그란벨 긴자 빌딩Ⅱ 10층)", addr: "Shinbashi 1-5-5, Minato City, Tokyo", note: "2일차 1/21(목) 10:00 · 5mg 3세트 직접 수령 · 신바시역 도보 5분", lat: 35.667631, lng: 139.760077, zoom: 16, url: "https://maps.google.com/?cid=307880588236325646&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" },
   { cat: "base", tag: "역", cls: "tag-move", name: "도쿄역 (JR 게이요선 환승)", addr: "1-chōme-9 Marunouchi, Chiyoda City, Tokyo 100-0005", note: "시오미역에서 3정거장 7분 · 환승 도보 약 10분", lat: 35.6812996, lng: 139.7670658, zoom: 15, url: "https://maps.google.com/?cid=11114180190203192&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" },
